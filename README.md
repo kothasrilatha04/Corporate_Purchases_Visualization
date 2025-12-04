@@ -13,8 +13,6 @@ This project uses Power BI to analyze **corporate co-purchase behavior**, focusi
 - Purchase volume distribution  
 - High-value customers & product associations  
 
-The dashboard transforms raw CSV data into clear visual insights for business stakeholders, procurement teams, and finance analysts.
-
 ---
 
 ## 🎯 Objectives of the Project
@@ -91,8 +89,6 @@ The dataset includes columns such as:
 | Date | Purchase date |
 | Category | Product category (optional / if included) |
 
-*(Your dataset may include slightly different column names — adjust accordingly.)*
-
 ---
 
 ## 🔧 Data Cleaning & Transformation Steps
@@ -144,4 +140,6 @@ This dashboard can be used for:
 
 ---
 
-## 🖼 Screenshots (if you want to add later)
+## 🖼 Screenshots:
+<img width="1693" height="917" alt="image" src="https://github.com/user-attachments/assets/29b8732c-167a-4001-a782-1166a63313dd" />
+
